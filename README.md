@@ -1,5 +1,8 @@
 # computational-materials-portfolio
 Python-based atomistic modelling, computational materials science, DFT workflows, phonon calculations and simulation analysis.
+## Repository Structure
+
+```text
 computational-materials-portfolio/
 │
 ├── README.md
@@ -31,4 +34,6 @@ computational-materials-portfolio/
 │
 └── 07_Data_Analysis_Visualisation/
     ├── plot_results.py
+    └── README.md
+```sults.py
     └── README.md
